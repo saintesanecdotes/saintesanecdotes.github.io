@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Authorization · Holy Anecdotes Publisher</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Authorization received</h1>
+<p>Copy the full address of this page and paste it into the publishing tool, then close this tab.</p>
+<p>Copiez l'adresse complète de cette page dans l'outil de publication, puis fermez l'onglet.</p>
+<p id="etat"></p>
+<script>
+  var q = new URLSearchParams(location.search);
+  document.getElementById('etat').textContent = q.get('code') ? 'Code présent ✔' : (q.get('error') ? 'Erreur : ' + q.get('error') : 'Aucun code.');
+</script>
+</body></html>
